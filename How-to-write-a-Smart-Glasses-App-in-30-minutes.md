@@ -19,9 +19,9 @@ If you haven't already, we highly suggest you skim our [Smart Glasses Manager Wi
 * Receiving data from outside sources and relaying said data to relevant apps
     * Example: SGM receives audio and generates transcripts which can be accessed from other smart glasses apps
 
-## Step 2: Understanding the SGMLib
+## Step 2: Understanding SGMLib
 
-The SGMLib is an Android library that provides a simple interface for apps to interact with the SGM. It currently supports the following features:
+SGMLib is an Android library that provides a simple interface for apps to interact with the SGM. It currently supports the following features:
 
 * Registering your app - and individual commands - with the SGM
 
@@ -35,7 +35,9 @@ The SGMLib is an Android library that provides a simple interface for apps to in
 
 ## Step 3: Understanding how they work together
 
-We recommend you start by using our [Example App](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/tree/master/SGM_android_library/app) as a base to work from. 
+### a) SGMLib Debug App walkthrough
+
+In this section, we'll be walking through our [Debug App](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/tree/master/SGM_android_library/app) in order to give you a good idea of how to use SGMLib.
 
 Once you have it opened in Android Studio, note the two main Java files: [MainActivity](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/blob/master/SGM_android_library/app/src/main/java/com/teamopensmartglasses/sgmlibdebugapp/MainActivity.java), and [SgmLibDebugAppService](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/blob/master/SGM_android_library/app/src/main/java/com/teamopensmartglasses/sgmlibdebugapp/SgmLibDebugAppService.java).
 
@@ -65,13 +67,13 @@ ArrayList<String> exampleArgs = new ArrayList<String>(Arrays.asList("Dogs", "Spo
 SGMCommand helloWorldWithArgsCommand = new SGMCommand("Debug With Args", myUUID, triggerPhrases, "Hello world command with args", true, argumentPrompt, exampleArgs);
 ```
 
-Next, we register the command with a callback that can be called by the SGM:
+Next, we register the command with a callback, which will be executed by the SGM when a user says one of your trigger phrases:
 
 ```
 sgmLib.registerCommand(helloWorldCommand, this::helloWorldCallback);
 ```
 
-Finally, we create our callback function ``helloWorldCallback(String args, long commandTime)``. Note that the SGMLib requires an argument parameter to be defined regardless of whether the command requires an argument from the user:
+Finally, we create our callback function `helloWorldCallback(String args, long commandTime)`. Please note that SGMLib requires the args parameter to be defined regardless of whether the command requires an argument from the user:
 
 ```
 public void helloWorldCallback(String args, long commandTime){
