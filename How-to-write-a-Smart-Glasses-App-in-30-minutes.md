@@ -60,8 +60,9 @@ SGMCommand helloWorldCommand = new SGMCommand("Debug One Shot", myUUID, triggerP
 We can also define a command that accepts arguments. This can be used, for example, in a search engine app, where the user needs to provide a search query after the initial command. Here's what that may look like:
 
 ```
-ArrayList<String> exampleArgs = new ArrayList<String>(Arrays.asList("dog", "cat", "and other args"));
-SGMCommand helloWorldWithArgsCommand = new SGMCommand("Debug With Args", myUUID, triggerPhrases, "Hello world command with args", true, "Debug args:", exampleArgs);
+String argumentPrompt = "Search query:";
+ArrayList<String> exampleArgs = new ArrayList<String>(Arrays.asList("Dogs", "Spongebob", "Chicago"));
+SGMCommand helloWorldWithArgsCommand = new SGMCommand("Debug With Args", myUUID, triggerPhrases, "Hello world command with args", true, argumentPrompt, exampleArgs);
 ```
 
 Next, we register the command with a callback that can be called by the SGM:
@@ -74,8 +75,9 @@ Finally, we create our callback function ``helloWorldCallback(String args, long 
 
 ```
 public void helloWorldCallback(String args, long commandTime){
-    //Callback triggered... Do something!
-    //For example, display a reference card:
+    // Callback triggered... Do something!
+    // For example, display a reference card:
+
     sgmLib.sendReferenceCard("TitleText", "BodyText");
 }
 ```
