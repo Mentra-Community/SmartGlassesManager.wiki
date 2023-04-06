@@ -7,6 +7,8 @@ Make sure all of these requirements are met for your app to work properly as a T
 dependencies {
     ...
     <TODO add SGMLib deployed Android library reference> //make sure you include this line
+    implementation "androidx.lifecycle:lifecycle-extensions:2.2.0"
+    annotationProcessor "androidx.lifecycle:lifecycle-compiler:2.2.0"
     ...
 }
 ```
