@@ -25,6 +25,11 @@ dependencies {
     }
 ```
 
+And added the FOREGROUND_SERVICE permission near the top of the AndroidManifest.xml file:
+```
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+```
+
 3. You added the SGM intent filter to your Android Manifest to your SGM TPA service:
 ```
         <service android:name="<your service name here>"
