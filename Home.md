@@ -1,6 +1,10 @@
-Welcome to the SmartGlassesManager documentation!
+##### Welcome to the SmartGlassesManager documentation!
+
+If you want to dive in to making your own smart glasses app, checkout [How To Write a Smart Glasses App in 30 Minutes](How-to-write-a-Smart-Glasses-App-in-30-minutes).
 
 This is an overview of working with the whole system - it describe the main SmartGlassesManager app, smart glasses thin clients (like the AndroidSmartGlasses client, ActiveLook, etc.), and third party apps (actual use cases/applications, i.e. the thing you want to use the SmartGlassesManager to make).
+
+
 
 # **Smart Glasses Manager Architecture**
 
