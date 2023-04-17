@@ -4,38 +4,49 @@ This guide aims to take you from knowing nothing about the Smart Glasses Manager
 
 ## Prerequisites
 
-* An android device
-    * (Optionally) a second android device for testing
-* Experience with AndroidSDK, Android Studio, Java
-* A pair of [compatible smart glasses](#linkToCompatibleDevices)
+* An Android smart phone
+* Experience with Android Studio + Java
+* A pair of compatible smart glasses
+    - Vuzix Shield, Engo 2, Inmo Air, Vuzix Blade 2
 
-## Step 1: Understanding the Smart Glasses Manager
+## Example Apps
 
-If you haven't already, we highly suggest you skim our [Smart Glasses Manager Wiki page](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/wiki/Smart-Glasses-Manager-Documentation#smart-glasses-manager-architecture) for more information on how it works. However, if you just want a basic synopsis, the Smart Glasses Manager (SGM) handles the following things:
+We provide example applications which use the SGMLib to implement smart glasses use cases. Use these apps as a reference or starting point for your own applications:
+
+- [SmartGlassesLanguageTranslation](https://github.com/TeamOpenSmartGlasses/SmartGlassesLanguageTranslation)
+- [SmartGlassesSearchEngine](https://github.com/TeamOpenSmartGlasses/SmartGlassesSearchEngine)
+
+## Troubleshooting
+
+If you're having trouble getting your app to work properly with the SGM, make sure your app meets all of the requirements here: [TPA Requirements](../TPA-Requirements)
+
+## Make Your Own Smart Glasses App
+
+### Step 1: Understanding the Smart Glasses Manager
+
+We highly suggest you skimming the [Smart Glasses Manager Docs](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/wiki/Smart-Glasses-Manager-Documentation#smart-glasses-manager-architecture) for more information on how it works. In summary, the Smart Glasses Manager (SGM) handles the following things:
 
 * Compatibility with a variety of smart glasses devices
-* The Bluetooth connection between a phone and smart glasses
+* The wireless connection between a phone and smart glasses
 * The logic as to what information / apps are to be displayed on the connected smart glasses at any given moment
-* Receiving data from outside sources and relaying said data to relevant apps
-    * Example: SGM receives audio and generates transcripts which can be accessed from other smart glasses apps
+* Commands UI
+* Transcription
+* Receiving and transmitting sensor data to relevant apps
 
-## Step 2: Understanding SGMLib
+### Step 2: Understanding SGMLib
 
-SGMLib is an Android library that provides a simple interface for apps to interact with the SGM. It currently supports the following features:
+SGMLib is an Android library that provides a simple interface for developers to write apps that display information on smart glasses through the SGM. It supports the following features:
 
-* Registering your app - and individual commands - with the SGM
-
-* Provides a service (`SmartGlassesAndroidService`) that can be started in the background by the SGM when required
-
-* Subscribing to data streams from the SGM, such as audio transcripts
-
-* Requesting the SGM to display information on the connected smart glasses. The following screens are currently available:
+* Displaying video and audio information on the connected smart glasses. The following screens are currently available:
     * ReferenceCard: static screen with a title and body
-    * ScrollingText: dynamic screen with a title and body that can be appended to
+    * ScrollingText: dynamic screen with a title and body of scrolling text
+* Registering your app and commands with the SGM
+* Provides an Android Service (`SmartGlassesAndroidService`) that runs continuously in the background and can be started by the SGM
+* Subscribing to data streams from the SGM, such as transcripts
 
-## Step 3: Understanding how they work together
+### Step 3: Understanding How They Work Together
 
-### a) SGMLib Debug App walkthrough
+#### SGMLib Debug App walkthrough
 
 In this section, we'll be walking through our [Debug App](https://github.com/TeamOpenSmartGlasses/SmartGlassesManager/tree/master/SGM_android_library/app) in order to give you a good idea of how to use SGMLib.
 
