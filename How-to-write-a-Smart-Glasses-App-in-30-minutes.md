@@ -101,7 +101,7 @@ public void helloWorldCallback(String args, long commandTime){
 
 ## Troubleshooting
 
-If you're having trouble getting your app to work properly with the SGM after following this guide, make sure your app meets all of the requirements here: [TPA Requirements](../TPA-Requirements)
+If you're having trouble getting your app to work properly with the SGM after following this guide, make sure your app meets all of the requirements here: [TPA Requirements](../wiki/TPA-Requirements)
 
 ### Help! I'm Still Stuck!
 
