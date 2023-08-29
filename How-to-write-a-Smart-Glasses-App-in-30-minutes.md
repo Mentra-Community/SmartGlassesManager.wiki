@@ -24,10 +24,6 @@ We provide example applications which use the SGMLib to implement smart glasses 
 - [FactChecker](https://github.com/TeamOpenSmartGlasses/SmartGlassesFactChecker)
 - [Language Translation](https://github.com/TeamOpenSmartGlasses/SmartGlassesLanguageTranslation)
 
-## Troubleshooting
-
-If you're having trouble getting your app to work properly with the SGM, make sure your app meets all of the requirements here: [TPA Requirements](../TPA-Requirements)
-
 ## Make Your Own Smart Glasses App
 
 ### Step 1: Understanding the Smart Glasses Manager
@@ -103,6 +99,10 @@ public void helloWorldCallback(String args, long commandTime){
 }
 ```
 
-## Help! I'm Stuck!
+## Troubleshooting
+
+If you're having trouble getting your app to work properly with the SGM after following this guide, make sure your app meets all of the requirements here: [TPA Requirements](../TPA-Requirements)
+
+### Help! I'm Still Stuck!
 
 If you have attempted to follow this guide and hit problems you are unable to solve with the help of StackOverflow, ChatGPT, some tinkering, etc., then send a message in the Discord asking for help with DETAILED DESCRIPTION OF WHAT YOU DID, WHAT HAPPENED, WHAT YOU ARE TRYING TO DO, THE COPY-PASTE OR SCREENSHOT OF THE ERROR, ETC.
