@@ -4,17 +4,25 @@ This guide aims to take you from knowing nothing about the Smart Glasses Manager
 
 ## Prerequisites
 
-* An Android smart phone
+* An Android 10+ smart phone
 * Experience with Android Studio + Java
-* A pair of compatible smart glasses
-    - Vuzix Shield, Engo 2, Inmo Air, Vuzix Blade 2
+* A pair of one of these compatible smart glasses
+    - Vuzix Ultralite OEM Reference Platform (requires Android 12+)
+    - Vuzix Shield
+    - Activelook Engo 1
+    - Activelook Engo 2
+    - Inmo Air
+    - Vuzix Blade 2
+    - TCL RayNeo X2
 
 ## Example Apps
 
 We provide example applications which use the SGMLib to implement smart glasses use cases. Use these apps as a reference or starting point for your own applications:
 
-- [SmartGlassesLanguageTranslation](https://github.com/TeamOpenSmartGlasses/SmartGlassesLanguageTranslation)
-- [SmartGlassesSearchEngine](https://github.com/TeamOpenSmartGlasses/SmartGlassesSearchEngine)
+- [Search Engine](https://github.com/TeamOpenSmartGlasses/SmartGlassesSearchEngine)
+- [ChatGPT](https://github.com/TeamOpenSmartGlasses/SmartGlassesChatGPT)
+- [FactChecker](https://github.com/TeamOpenSmartGlasses/SmartGlassesFactChecker)
+- [Language Translation](https://github.com/TeamOpenSmartGlasses/SmartGlassesLanguageTranslation)
 
 ## Troubleshooting
 
@@ -95,3 +103,6 @@ public void helloWorldCallback(String args, long commandTime){
 }
 ```
 
+## Help! I'm Stuck!
+
+If you have attempted to follow this guide and hit problems you are unable to solve with the help of StackOverflow, ChatGPT, some tinkering, etc., then send a message in the Discord asking for help with DETAILED DESCRIPTION OF WHAT YOU DID, WHAT HAPPENED, WHAT YOU ARE TRYING TO DO, THE COPY-PASTE OR SCREENSHOT OF THE ERROR, ETC.
